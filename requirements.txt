@@ -1,0 +1,12 @@
+# Tested on qBraid Lab, Python 3.12, CPU only.
+# Install CPU-only PyTorch first to avoid the multi-GB CUDA build:
+#   pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+qubo-solver==0.10.1
+qoolqit==1.7.0
+pulser==1.10.1
+emu-mps==2.11.2
+emu-sv==2.11.2
+qbraid==0.13.1
+numpy
+scipy
+matplotlib
