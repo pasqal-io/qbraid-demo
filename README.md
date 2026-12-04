@@ -24,8 +24,8 @@ The cloud targets run through qBraid with only a qBraid account; no Pasqal crede
 ## Run it on qBraid
 
 1. Install the project from qBraid Explore. That installs this repository and the **Pasqal QUBO**
-   environment, which provides the Jupyter kernel **`Python 3 [Pasqal]`**.
-2. Open `co2_injection_sites.ipynb` and select the **Python 3 [Pasqal]** kernel.
+   environment, which provides the Jupyter kernel **`Python 3 [Pasqal QUBO]`**.
+2. Open `co2_injection_sites.ipynb` and select the **Python 3 [Pasqal QUBO]** kernel.
 3. Run the cells from the top. Sections 1–7 are free and take a few minutes on CPU.
 4. Section 8 submits to EMU-MPS or FRESNEL_CAN1 **only if you set `SUBMIT = True`**. Results are
    fetched later, so you can close the notebook while a job waits in the queue.
